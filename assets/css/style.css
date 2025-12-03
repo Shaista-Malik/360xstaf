@@ -1,0 +1,121 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #fff;
+    font-family: sans-serif;
+    line-height: 1.5;
+}
+:root{
+    --colorPrimary:rgb(84, 14, 14);
+    --ffPrimary:sans-serif
+}
+.headerwrapper{
+    background-color: hsl(0, 40%, 96%);
+    padding-block: 1rem;
+}
+
+.container{
+    max-width: 1300px;
+    margin: 0 auto;
+    padding-inline: 1rem;
+}
+
+.headerinner {
+    background-color: crimson;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+}
+.brand_logo{
+    height: 3rem;
+    width: auto;
+}
+.headerinner ul {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 1rem;
+}
+.headerinner ul a{
+    color: black;
+    text-decoration: none;
+}
+
+.headerinner ul a:hover{
+    color: var(--colorPrimary);
+}
+.btn{
+    color: #fff;
+    background-color: var(--colorPrimary);
+    padding:.9rem .1rem;
+    display: inline-block;
+    border-radius: .25rem;
+    border: 1px solid var(--colorPrimary);
+    text-decoration: none;
+}
+.btn:hover{
+    background-color: #fff;
+    color: var(--colorPrimary);
+
+}
+
+
+.services_sec{
+    padding-block: 3rem;
+}
+
+.cvscardwrap{
+    display: flex;
+    flex-wrap: wrap;
+   
+}
+.svc_card{
+    --flexVal:33.333%;
+    --space:.5rem;
+    max-width:var(--flexVal);
+    padding-inline: var(--space);
+    margin-bottom: calc(var(--space)*2);
+    /* background-color: #bc2020; */
+    
+
+}
+.svc_card figure {
+    background-color: #f3f3f7;
+    border-radius: 1rem;
+    overflow: hidden;
+    
+}
+.svc_card figure figcaption{
+    padding: 1.5rem;
+}
+.svc_card img{
+    width: 100%;
+    height: auto;
+}
+
+
+     /* ..mediaqueries.. */
+@media (max-width:767.99px)  {
+    .svc_card{
+    --flexVal:50%;
+    }
+
+    .svc_card figure {
+    background-color: #31315a;
+    }
+}  
+
+@media (max-width:575.99px)  {
+    .svc_card{
+    --flexVal:100%;
+    }
+
+    .svc_card figure {
+    background-color: #a9650c;
+    }
+}
